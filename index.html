@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Professional Portfolio of a Structural Designer specializing in Revit, Tekla, STAAD.Pro, ETABS, AutoCAD, and Navisworks.">
+    <title>Structural Design Portfolio</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header id="header">
+        <nav class="navbar">
+            <div class="logo">STRUCTURAL<span>DESIGNER</span></div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#skills">Expertise</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Precision in Every <span class="highlight">Structure</span></h1>
+                    <p class="hero-subtitle">Expert Structural Designer & BIM Specialist</p>
+                    <div class="hero-tech-stack">
+                        <span>Revit</span> / <span>Tekla</span> / <span>STAAD.Pro</span> / <span>ETABS</span> /
+                        <span>AutoCAD</span> / <span>Navisworks</span>
+                    </div>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View Portfolio</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-image-container">
+                    <div class="hero-image-placeholder">
+                        <span>Your Photo Here</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-background-pattern"></div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title">Technical Expertise</h2>
+                <div class="skills-grid">
+                    <!-- Revit -->
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fas fa-building"></i></div>
+                        <h3>Revit Structure</h3>
+                        <p>BIM Modeling, Parametric Families, Documentation</p>
+                    </div>
+                    <!-- Tekla -->
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fas fa-cube"></i></div>
+                        <h3>Tekla Structures</h3>
+                        <p>Steel Detailing, Fabrication Drawings, 3D Modeling</p>
+                    </div>
+                    <!-- STAAD.Pro -->
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fas fa-chart-line"></i></div>
+                        <h3>STAAD.Pro</h3>
+                        <p>Structural Analysis, Design Optimization, FEA</p>
+                    </div>
+                    <!-- ETABS -->
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fas fa-layer-group"></i></div>
+                        <h3>ETABS</h3>
+                        <p>High-rise Building Analysis, Shear Wall Design</p>
+                    </div>
+                    <!-- AutoCAD -->
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fas fa-drafting-compass"></i></div>
+                        <h3>AutoCAD</h3>
+                        <p>2D Drafting, Detailing, Layouts</p>
+                    </div>
+                    <!-- Navisworks -->
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fas fa-project-diagram"></i></div>
+                        <h3>Navisworks</h3>
+                        <p>Clash Detection, 4D Simulation, Coordination</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section bg-darker">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="filter-controls">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="revit">Revit</button>
+                    <button class="filter-btn" data-filter="tekla">Tekla</button>
+                    <button class="filter-btn" data-filter="staad">STAAD.Pro</button>
+                    <button class="filter-btn" data-filter="etabs">ETABS</button>
+                </div>
+                <div class="projects-grid">
+                    <!-- Placeholder Project 1 -->
+                    <div class="project-card" data-category="revit">
+                        <div class="project-image">
+                            <!-- In a real site, real images go here. Using a CSS placeholder for now -->
+                            <div class="img-placeholder revit-bg">Revit High-Rise</div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Commercial High-Rise</h3>
+                            <p>Full BIM model LOD 350 utilizing Revit Structure.</p>
+                            <span class="tag">Revit</span>
+                        </div>
+                    </div>
+                    <!-- Placeholder Project 2 -->
+                    <div class="project-card" data-category="tekla">
+                        <div class="project-image">
+                            <div class="img-placeholder tekla-bg">Industrial Steel</div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Industrial Warehouse</h3>
+                            <p>Detailed steel connection design and fabrication drawings.</p>
+                            <span class="tag">Tekla</span>
+                        </div>
+                    </div>
+                    <!-- Placeholder Project 3 -->
+                    <div class="project-card" data-category="staad">
+                        <div class="project-image">
+                            <div class="img-placeholder staad-bg">Bridge Analysis</div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Pedestrian Bridge</h3>
+                            <p>Structural analysis and load testing simulation.</p>
+                            <span class="tag">STAAD.Pro</span>
+                        </div>
+                    </div>
+                    <!-- Placeholder Project 4 -->
+                    <div class="project-card" data-category="etabs">
+                        <div class="project-image">
+                            <div class="img-placeholder etabs-bg">Seismic Design</div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Residential Complex</h3>
+                            <p>Seismic analysis and shear wall design for 20-story building.</p>
+                            <span class="tag">ETABS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h3>Let's Build Together</h3>
+                        <p>Looking for a structural expert for your next project? Reach out to discuss how I can help.
+                        </p>
+                        <ul class="contact-details">
+                            <li><i class="fas fa-envelope"></i> email@example.com</li>
+                            <li><i class="fas fa-phone"></i> +1 234 567 890</li>
+                            <li><i class="fas fa-map-marker-alt"></i> City, Country</li>
+                        </ul>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="5" placeholder="Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Structural Portfolio. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>
